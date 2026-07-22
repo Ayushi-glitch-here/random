@@ -3,3 +3,10 @@ Second Line !!
 Third line.
 Fourth line.
 Hello !!
+
+
+feature sub(a,b) {
+    if (!a>b) throw new Error('Its an error')
+    return a-b;
+}
+sub(1,2)
